@@ -8,7 +8,7 @@ Windows Snipping Tool이 캡처를 저장할 때 클립보드의 이미지를 �
 
 Win+Shift+S 캡처는 이미지를 클립보드에 놓고, Windows 11 Snipping Tool은 PNG 파일을 `Pictures\Screenshots` 폴더에 저장합니다. snip-to-path는 이 폴더를 감시합니다.
 
-새 PNG가 저장되면 클립보드의 이미지 포맷(DIB와 PNG)을 원시 바이트로 보존한 상태로 파일 경로 텍스트와 FileDropList를 클립보드에 병합합니다. 캡처 도구가 클립보드를 늦게 덮어 쓰는 경우 경로를 다시 병합합니다. 자신은 어떤 파일도 만들지 않으며, 캡처 파일과 이미지도 수정하지 않습니다.
+새 PNG가 저장되면 클립보드의 이미지 포맷을 보존한 상태로 파일 경로 텍스트와 FileDropList를 클립보드에 병합합니다. FileDropList는 파일 목록을 담는 클립보드 형식으로, 파일 붙여 넣기를 지원하는 앱에서는 경로 대신 파일이 붙습니다. 캡처 도구가 클립보드를 늦게 덮어 쓰는 경우 경로를 다시 병합합니다. 자신은 어떤 파일도 만들지 않으며, 캡처 파일과 이미지도 수정하지 않습니다.
 
 ## 요구 사항
 
@@ -40,4 +40,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File uninstall.ps1
 
 ## 로그
 
-동작 기록은 `%LOCALAPPDATA%\SnipToPath\log.txt`에 쌓입니다. 캡처 이벤트, 병합된 이미지 포맷, 재병합, 오류가 기록됩니다.
+동작 기록은 `%LOCALAPPDATA%\SnipToPath\log.txt`에 쌓입니다. 문제를 진단할 때 이 로그를 확인합니다.
